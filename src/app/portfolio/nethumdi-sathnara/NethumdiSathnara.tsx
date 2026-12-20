@@ -28,7 +28,7 @@ import { useRef } from "react";
 const experience = [
   {
     year: "Current",
-    role: "Chef",
+    role: "Assistant Chef",
     company: "North Pond, Canada",
     description:
       "Preparing and cooking food according to restaurant requirements and standards. Performing daily food preparation, maintaining workstation cleanliness and organization, assisting with smooth service-hour operations, collaborating with kitchen team members, and following proper food handling and hygiene practices.",
@@ -232,13 +232,13 @@ export default function NethumdiSathnara() {
                 className="mt-7"
               >
                 <p className="text-lg font-medium sm:text-xl">
-                  Chef
+                  Assistant Chef
                   <span className="mx-2 text-[#9a7650]">|</span>
                   Culinary Professional
                 </p>
 
                 <p className="mt-4 max-w-xl text-sm leading-7 text-black/60 sm:text-[15px]">
-                  Motivated and dedicated Chef with hands-on kitchen experience
+                  Motivated and dedicated Assistant Chef with hands-on kitchen experience
                   in Canada and Sri Lanka, skilled in food preparation, kitchen
                   organization, and Canadian &amp; Western cuisine.
                 </p>
@@ -307,7 +307,7 @@ export default function NethumdiSathnara() {
                     </p>
 
                     <p className="mt-1 text-sm font-medium">
-                      Chef — North Pond, Canada
+                      Assistant Chef — North Pond, Canada
                     </p>
                   </div>
                 </div>
@@ -362,7 +362,7 @@ export default function NethumdiSathnara() {
               </p>
 
               <p className="mt-8 max-w-2xl text-sm leading-7 text-white/55">
-                Motivated and dedicated Chef with hands-on experience in
+                Motivated and dedicated Assistant Chef with hands-on experience in
                 professional kitchen environments in Canada and Sri Lanka.
                 Skilled in food preparation, cooking, kitchen organization, and
                 maintaining a clean working environment. Familiar with Canadian

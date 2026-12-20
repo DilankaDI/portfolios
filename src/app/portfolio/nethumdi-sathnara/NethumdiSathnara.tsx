@@ -232,7 +232,7 @@ export default function NethumdiSathnara() {
                 className="mt-7"
               >
                 <p className="text-lg font-medium sm:text-xl">
-                  Assistant Chef
+                  Chef
                   <span className="mx-2 text-[#9a7650]">|</span>
                   Culinary Professional
                 </p>
